@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  /><link rel="preload" href="/api/state" as="fetch" crossorigin="anonymous"><title>Wild Soul Club©</title
+  ><link rel="icon" href="wsc-mark.webp" /><link
+    rel="stylesheet"
+    href="style.css?v=12"
+  />
+  <svg width="0" height="0" style="position: absolute">
+    <symbol id="heart" viewBox="-4 -4 72 64">
+      <path
+        d="M2.53725 8.94154C-2.65195 17.4906 1.00387 25.8117 5.59813 30.2281L32.4604 56L58.7557 30.3202C63.0287 25.5693 64.6666 20.5299 63.7569 14.9185C62.5004 7.1561 56.1037 1.13372 48.2017 0.273726C43.3553 -0.248088 38.6736 1.12342 35.0197 4.15976C34.0362 4.97672 33.1572 5.89005 32.3911 6.88277C31.4821 5.75248 30.4163 4.71854 29.2108 3.80219C25.009 0.608875 19.6604 -0.658994 14.5228 0.327059C9.65689 1.26705 5.28924 4.40582 2.53725 8.94154Z"
+        stroke="currentColor"
+        stroke-width="4"
+      />
+    </symbol>
+  </svg>
+  <header>
+    <button id="burger" aria-label="Menu" aria-expanded="false">☰</button
+    ><a href="#home" class="logo">wild soul club©</a>
+    <a href="#fav" aria-label="Favourites" id="saved"
+      ><svg><use href="#heart" /></svg
+    ></a>
+    <nav id="nav">
+      <div class="shop">
+        <a href="#shop">Shop</a>
+        <div id="categories"></div>
+      </div>
+      <a href="#campaigns">Collection</a><a href="#profile">Profile</a>
+    </nav>
+    <button id="bag" aria-label="Shopping cart">
+      <svg viewBox="0 0 22 24" stroke="black" stroke-width="1.6">
+        <path d="M3 6H19L21 23H1Z M7 10V5a4 4 0 0 1 8 0v5" /></svg
+      ><sup></sup><span></span>
+    </button>
+  </header>
+  <main></main>
+  <dialog id="drawer"></dialog>
+  <div id="toast" role="status"></div>
+  <script src="/shared.js?v=8"></script><script src="/app.js?v=10"></script>
+</html>
